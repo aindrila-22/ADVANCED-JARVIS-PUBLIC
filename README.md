@@ -1,7 +1,7 @@
 
 # ADVANCED JARVIS – AI-Powered Desktop Voice Assistant
 
-ADVANCED JARVIS is a Python-based desktop assistant designed to make everyday computer interaction easier through voice commands, speech recognition, artificial intelligence, and automation.
+ADVANCED JARVIS is a Python-based desktop assistant designed to make everyday computer interaction easier through voice commands, speech recognition, artificial intelligence, and desktop automation.
 
 The project integrates the Groq API to provide intelligent conversational responses.
 
@@ -50,10 +50,10 @@ https://www.python.org/downloads/
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/aindrila-22/ADVANCED-JARVIS-PUBLIC.git
 ```
 
-Or download the ZIP file from GitHub.
+Alternatively, download the ZIP file from the GitHub repository.
 
 ### 3. Install Dependencies
 
@@ -75,33 +75,34 @@ Set it as a Windows environment variable:
 setx GROQ_API_KEY "YOUR_API_KEY"
 ```
 
-Replace YOUR_API_KEY with your own key.
+Replace YOUR_API_KEY with your own Groq API key.
 
-Restart Command Prompt or IDLE after setting the variable.
+Restart Command Prompt or Python IDLE after setting the variable.
 
 Never share your API key publicly.
 
 ### 5. Run JARVIS
 
-Execute:
+Execute the following command:
 
 ```bash
 python ADVANCEDJARVIS.py
 ```
 
-## Requirements
+## System Requirements
 
 - Windows computer
 - Python installed
 - Internet connection for AI responses
-- Microphone and speakers for voice features
+- Microphone for voice input
+- Speakers or headphones for voice output
 - Personal Groq API key
 
 ## Security
 
-API keys are stored using environment variables rather than being written directly into the source code.
-
-Personal memory files and private credentials should not be uploaded to GitHub.
+- API keys are stored using environment variables.
+- Private credentials should never be uploaded to GitHub.
+- Personal memory files should not be shared publicly.
 
 ## Developer
 
@@ -113,3 +114,7 @@ Created as a personal Python and AI development project.
 - More desktop automation features.
 - Enhanced conversational memory.
 - Additional AI-powered capabilities.
+
+## Repository
+
+GitHub: https://github.com/aindrila-22/ADVANCED-JARVIS-PUBLIC
