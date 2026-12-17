@@ -1,0 +1,27 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Private API keys and environment files
+.env
+.env.*
+*.pem
+*.key
+
+# JARVIS personal memory and history
+jarvis_memory.json
+memory.json
+*_memory.json
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Virtual environments
+venv/
+.venv/
+
+# IDE settings
+.idea/
+.vscode/
